@@ -1,0 +1,39 @@
+* {
+  font-family: "Tahoma", "Segoe UI", system-ui, sans-serif;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #f8f9fa;
+}
+
+.table-header {
+  background-color: #f2f4f6 !important;
+}
+
+.table-header th {
+  background-color: #f2f4f6 !important;
+}
+
+.table tbody tr:hover {
+  background-color: #f8f9fa;
+}
+
+.btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+::-webkit-scrollbar {
+  height: 4px;
+  width: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 10px;
+}
